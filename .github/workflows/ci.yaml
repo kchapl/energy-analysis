@@ -19,7 +19,7 @@ jobs:
           java-version-file: .java-version
           cache: sbt
 
-      - uses: sbt/setup-sbt@v1.5.15
+      - uses: sbt/setup-sbt@v1.5.16
 
       - name: Run SBT tasks
         run: sbt "scalafmtCheckAll; scalafmtSbtCheck; test"
